@@ -1,0 +1,20 @@
+
+MOTOR INSURANCE POLICY
+
+1. Coverage:
+The policy covers accidental damage to the insured vehicle.
+
+2. Eligibility:
+Vehicles below 15 years of age are eligible.
+
+3. Exclusions:
+Damage caused intentionally by the policyholder is excluded.
+
+4. Claims:
+Claims must be submitted within 30 days of the incident.
+
+5. Billing:
+The annual premium must be paid before policy activation.
+
+6. Missing Business Rule:
+The document does not specify the deductible amount.

@@ -1,0 +1,30 @@
+# Environment variables
+.env
+**/.env
+
+# Virtual environments
+venv/
+**/venv/
+.venv/
+**/.venv/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded policy documents and generated indexes
+**/data/uploads/
+**/data/indexes/
+**/faiss_index/
+
+# Generated vector databases
+**/data/vectors/
+
+# Workflow checkpoint files
+**/data/workflow_checkpoints.sqlite*
